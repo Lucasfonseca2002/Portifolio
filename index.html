@@ -1,184 +1,370 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portfólio</title>
-    
-    <!-- Favicons com iniciais LF -->
-    <link rel="icon" href="favicon.ico" sizes="any">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <link rel="icon" type="image/png" href="/assents/favicon-32x32.png" sizes="32x32">
-    
-    <!-- Favicons para dispositivos Apple -->
-    <!-- <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"> -->
-    
-    <!-- Favicon para Windows/Microsoft -->
-    <!-- <meta name="msapplication-TileColor" content="#4d9de0">
-    <meta name="msapplication-TileImage" content="mstile-144x144.png">
-     -->
-    <!-- Manifest para PWA -->
-    <!-- <link rel="manifest" href="site.webmanifest"> -->
-    
-    <!-- Cor do tema para navegadores mobile -->
-    <!-- <meta name="theme-color" content="#121212"> -->
-    
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Básico -->
+    <title>
+      Lucas Fonseca | Engenheiro de Dados Jr | Python, SQL, Power BI
+    </title>
+    <meta
+      name="description"
+      content="Portfólio de Lucas Fonseca, Engenheiro de Dados Jr especializado em Python, SQL, Power BI, ETL e Análise de Dados. Formado em Análise e Desenvolvimento de Sistemas pela PUC Goiás."
+    />
+    <meta
+      name="keywords"
+      content="Engenheiro de Dados, Data Engineer, Python, SQL, Power BI, ETL, Análise de Dados, Data Analytics, PostgreSQL, Pandas, Lucas Fonseca"
+    />
+    <meta name="author" content="Lucas Fonseca" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://lucasfonseca.dev" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lucasfonseca.dev" />
+    <meta
+      property="og:title"
+      content="Lucas Fonseca | Engenheiro de Dados Jr"
+    />
+    <meta
+      property="og:description"
+      content="Engenheiro de Dados Jr especializado em Python, SQL, Power BI e ETL. Confira meu portfólio com projetos de análise e engenharia de dados."
+    />
+    <meta
+      property="og:image"
+      content="https://lucasfonseca.dev/assets/images/profile/perfil.jpg"
+    />
+    <meta property="og:locale" content="pt_BR" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://lucasfonseca.dev" />
+    <meta
+      name="twitter:title"
+      content="Lucas Fonseca | Engenheiro de Dados Jr"
+    />
+    <meta
+      name="twitter:description"
+      content="Engenheiro de Dados Jr especializado em Python, SQL, Power BI e ETL."
+    />
+    <meta
+      name="twitter:image"
+      content="https://lucasfonseca.dev/assets/images/profile/perfil.jpg"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon-32x32.png" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/design-tokens.css" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+    <link rel="stylesheet" href="assets/css/mobile-menu.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
     <header>
-        <div class="logo">
-            <h1>Portfólio</h1>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="#home" class="active">Home</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#projetos-header">Projetos</a></li>
-            </ul>
-        </nav>
+      <div class="logo">
+        <h1>Portfólio</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#certificados">Certificados</a></li>
+          <li><a href="#projetos-header">Projetos</a></li>
+        </ul>
+      </nav>
     </header>
 
-
     <section id="home" class="hero">
-        <div class="profile-container">
-            <div class="profile-image">
-                <img src="./assents/perfil.jpg" alt="Minha foto de perfil">
-            </div>
-            <div class="profile-info">
-                <p class="greeting">Olá, eu sou</p>
-                <h2>Lucas Fonseca</h2>
-                <p class="bio">Estudante de Análise de Dados, Business Intelligence e Machine Learning.</p>
-                <div class="social-links">
-                    <a href="https://github.com/Lucasfonseca2002" class="social-icon github" target="_blank">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/lucas-fonseca-21080a203/" class="social-icon linkedin" target="_blank">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <!-- Correção do caminho do PDF -->
-                    <a href="./assents/Currículo Lucas.pdf" class="cv-button" download>Download CV</a>
-                </div>
-            </div>
+      <div class="profile-container">
+        <div class="profile-image">
+          <img
+            src="assets/images/profile/perfil.jpg"
+            alt="Minha foto de perfil"
+          />
         </div>
+        <div class="profile-info">
+          <p class="greeting">Olá, eu sou</p>
+          <h2>Lucas Fonseca</h2>
+          <p class="bio">Análise de Sistemas, Engenharia de Dados e IA.</p>
+          <div class="social-links">
+            <a
+              href="https://github.com/Lucasfonseca2002"
+              class="social-icon github"
+              target="_blank"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/lucas-fonseca-21080a203/"
+              class="social-icon linkedin"
+              target="_blank"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a
+              href="assets/documents/cv/Currículo Lucas.pdf"
+              class="cv-button"
+              download
+              >Download CV</a
+            >
+          </div>
+        </div>
+      </div>
     </section>
 
-<!-- Sobre Mim -->
+    <!-- Sobre Mim -->
 
     <section id="sobre" class="sobre-section">
-        <div class="container">
-            <div class="sobre-content">
-                <div class="sobre-header">
-                    <h2>Sobre Mim</h2>
-                    <h3>Analista de Dados</h3>
-                </div>
-                <div class="sobre-text">
-                    <p class="bio">
-                        Sou um estudante de Ciência de Dados com experiência em projetos de 
-                        análise com Python, SQL e ferramentas de BI como Power BI. Desenvolvo 
-                        projetos de análise exploratória, visualização de dados e estou inciando meus 
-                        estudos em Machine Learning, focando em algoritmos de classificação e 
-                        regressão. Estou sempre aprimorando meus conhecimentos através de 
-                        cursos e competições no Kaggle, com interesse em Deep Learning e técnicas 
-                        avançadas de processamento de dados.
-                    </p>
-                </div>
-            </div>
+      <div class="container">
+        <div class="sobre-content">
+          <div class="sobre-header">
+            <h2>Sobre Mim</h2>
+            <h3>Analista de Sistemas</h3>
+          </div>
+          <div class="sobre-text">
+            <p class="bio">
+              Formado em Análise de Sistemas, possuo experiência em projetos de
+              análise de dados utilizando SQL, Python e ferramentas de BI como
+              Power BI. Desenvolvo projetos em engenharia de dados, incluindo
+              ETLs, pipelines de dados e soluções de Inteligência Artificial.
+              Minha experiência abrange desde análise exploratória e
+              visualização de dados até implementação de processos automatizados
+              para transformação e processamento de grandes volumes de
+              informações. Tenho conhecimentos em sistemas como CRM, ERPs e
+              modulos de SAP como MM e SD focados em integrações de sistemas.
+            </p>
+          </div>
         </div>
+      </div>
     </section>
 
-<!-- Minhas Habilidades -->
+    <!-- Minhas Habilidades -->
 
     <section id="habilidades" class="habilidades-section">
-    <div class="container">
+      <div class="container">
         <div class="section-header">
-            <h2>Minhas Habilidades</h2>
-            <div class="header-line"></div>
+          <h2>Minhas Habilidades</h2>
+          <div class="header-line"></div>
         </div>
-        
+
         <div class="skills-container">
-            <!-- Ciência de Dados -->
-            <div class="skill-category">
-                <h3>Ciência de Dados</h3>
-                <div class="skill-cards">
-                    <div class="skill-card">
-                        <div class="skill-info">
-                            <span class="skill-name">Python</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 50%;" data-value="50"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-info">
-                            <span class="skill-name">Pandas</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 35%;" data-value="35"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-info">
-                            <span class="skill-name">NumPy</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 30%;" data-value="30"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-info">
-                            <span class="skill-name">Matplotlib</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 35%;" data-value="35"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-info">
-                            <span class="skill-name">Seaborn</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 35%;" data-value="35"></div>
-                        </div>
-                    </div>
-                </div>
+          <!-- Engenharia de Dados -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i class="fas fa-database category-icon"></i>
+              <h3>Engenharia de Dados</h3>
             </div>
-            
-            <!-- Análise de Dados -->
-            <div class="skill-category">
-                <h3>Análise de Dados</h3>
-                <div class="skill-cards">
-                    <div class="skill-card">
-                        <div class="skill-info">
-                            <span class="skill-name">Power BI</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 60%;" data-value="60"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-info">
-                            <span class="skill-name">Excel</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 70%;" data-value="70"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card">
-                        <div class="skill-info">
-                            <span class="skill-name">SQL</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" style="width: 40%;" data-value="4"></div>
-                        </div>
-                    </div>
+            <div class="skill-cards">
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fab fa-python skill-icon"></i>
                 </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">Python</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 65%"
+                      data-value="65"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fas fa-database skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">SQL</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 60%"
+                      data-value="60"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fas fa-project-diagram skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">ETL / Pipelines</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 55%"
+                      data-value="55"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fas fa-server skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">PostgreSQL</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 55%"
+                      data-value="55"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fas fa-code skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">APIs</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 50%"
+                      data-value="50"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fab fa-git-alt skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">Git</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 60%"
+                      data-value="60"
+                    ></div>
+                  </div>
+                </div>
+              </div>
             </div>
-            
-            <!-- Machine Learning -->
-            <!-- <div class="skill-category">
+          </div>
+
+          <!-- Análise de Dados -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i class="fas fa-chart-line category-icon"></i>
+              <h3>Análise de Dados</h3>
+            </div>
+            <div class="skill-cards">
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fas fa-chart-bar skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">Power BI</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 65%"
+                      data-value="65"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fas fa-file-excel skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">Excel</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 70%"
+                      data-value="70"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fas fa-table skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">Pandas</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 55%"
+                      data-value="55"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fas fa-chart-area skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">Visualização de Dados</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 60%"
+                      data-value="60"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon-wrapper">
+                  <i class="fas fa-search-plus skill-icon"></i>
+                </div>
+                <div class="skill-content">
+                  <div class="skill-info">
+                    <span class="skill-name">Análise Exploratória</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div
+                      class="progress-fill"
+                      style="width: 60%"
+                      data-value="60"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Machine Learning -->
+          <!-- <div class="skill-category">
                 <h3>Machine Learning</h3>
                 <div class="skill-cards">
                     <div class="skill-card">
@@ -200,427 +386,572 @@
                 </div>
             </div> -->
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<!-- Projetos Header -->
+    <!-- Certificados -->
 
-<section id="projetos-header" class="projetos-header-section">
-    <div class="container">
+    <section id="certificados" class="certificados-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Certificados e Formação</h2>
+          <p class="section-subtitle">
+            Formação acadêmica e cursos complementares que fundamentam minha
+            expertise
+          </p>
+          <div class="header-line"></div>
+        </div>
+
+        <!-- Formação Acadêmica -->
+        <div class="certificados-category">
+          <div class="category-title">
+            <i class="fas fa-graduation-cap category-icon"></i>
+            <h3>Formação Acadêmica</h3>
+          </div>
+
+          <div class="certificados-grid">
+            <div class="certificado-card" data-category="academico">
+              <div class="certificado-header">
+                <div class="certificado-icon">
+                  <i class="fas fa-university"></i>
+                </div>
+                <div class="certificado-badge">Graduação</div>
+              </div>
+              <div class="certificado-info">
+                <h3 class="certificado-titulo">
+                  Análise e Desenvolvimento de Sistemas
+                </h3>
+                <p class="certificado-instituicao">
+                  <i class="fas fa-school"></i>
+                  PUC Goiás
+                </p>
+                <p class="certificado-data">
+                  <i class="fas fa-calendar-alt"></i>
+                  Concluído em 2025
+                </p>
+              </div>
+              <div class="certificado-actions">
+                <button
+                  onclick="
+                    openPdfModal(
+                      'assets/documents/certificates/certificado_ads.pdf',
+                      'Análise e Desenvolvimento de Sistemas',
+                    )
+                  "
+                  class="certificado-btn"
+                >
+                  <i class="fas fa-file-pdf"></i>
+                  Ver Certificado
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cursos Complementares -->
+        <div class="certificados-category">
+          <div class="category-title">
+            <i class="fas fa-certificate category-icon"></i>
+            <h3>Cursos e Certificações</h3>
+          </div>
+
+          <div class="certificados-grid">
+            <!-- Certificado 1 -->
+            <div class="certificado-card" data-category="curso">
+              <div class="certificado-header">
+                <div class="certificado-icon">
+                  <i class="fab fa-python"></i>
+                </div>
+                <div class="certificado-badge">Python</div>
+              </div>
+              <div class="certificado-info">
+                <h3 class="certificado-titulo">Python para Data Science</h3>
+                <p class="certificado-instituicao">
+                  <i class="fas fa-school"></i>
+                  Alura
+                </p>
+                <p class="certificado-data">
+                  <i class="fas fa-calendar-alt"></i>
+                  2024
+                </p>
+                <div class="certificado-skills">
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">Pandas</span>
+                  <span class="skill-tag">NumPy</span>
+                </div>
+              </div>
+              <div class="certificado-actions">
+                <button
+                  onclick="
+                    openPdfModal(
+                      'assets/documents/certificates/certificado_python.pdf',
+                      'Python para Data Science',
+                    )
+                  "
+                  class="certificado-btn"
+                >
+                  <i class="fas fa-file-pdf"></i>
+                  Ver Certificado
+                </button>
+              </div>
+            </div>
+
+            <!-- Certificado 2 -->
+            <div class="certificado-card" data-category="curso">
+              <div class="certificado-header">
+                <div class="certificado-icon">
+                  <i class="fas fa-database"></i>
+                </div>
+                <div class="certificado-badge">SQL</div>
+              </div>
+              <div class="certificado-info">
+                <h3 class="certificado-titulo">SQL para Análise de Dados</h3>
+                <p class="certificado-instituicao">
+                  <i class="fas fa-school"></i>
+                  Plataforma de Ensino
+                </p>
+                <p class="certificado-data">
+                  <i class="fas fa-calendar-alt"></i>
+                  2024
+                </p>
+                <div class="certificado-skills">
+                  <span class="skill-tag">SQL</span>
+                  <span class="skill-tag">PostgreSQL</span>
+                  <span class="skill-tag">MySQL</span>
+                </div>
+              </div>
+              <div class="certificado-actions">
+                <button
+                  onclick="
+                    openPdfModal(
+                      'assets/documents/certificates/certificado_sql.pdf',
+                      'SQL para Análise de Dados',
+                    )
+                  "
+                  class="certificado-btn"
+                >
+                  <i class="fas fa-file-pdf"></i>
+                  Ver Certificado
+                </button>
+              </div>
+            </div>
+
+            <!-- Certificado 3 -->
+            <div class="certificado-card" data-category="curso">
+              <div class="certificado-header">
+                <div class="certificado-icon">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="certificado-badge">Power BI</div>
+              </div>
+              <div class="certificado-info">
+                <h3 class="certificado-titulo">Power BI Completo</h3>
+                <p class="certificado-instituicao">
+                  <i class="fas fa-school"></i>
+                  Plataforma de Ensino
+                </p>
+                <p class="certificado-data">
+                  <i class="fas fa-calendar-alt"></i>
+                  2023
+                </p>
+                <div class="certificado-skills">
+                  <span class="skill-tag">Power BI</span>
+                  <span class="skill-tag">DAX</span>
+                  <span class="skill-tag">ETL</span>
+                </div>
+              </div>
+              <div class="certificado-actions">
+                <button
+                  onclick="
+                    openPdfModal(
+                      'assets/documents/certificates/certificado_powerbi.pdf',
+                      'Power BI Completo',
+                    )
+                  "
+                  class="certificado-btn"
+                >
+                  <i class="fas fa-file-pdf"></i>
+                  Ver Certificado
+                </button>
+              </div>
+            </div>
+
+            <!-- Certificado 4 -->
+            <div class="certificado-card" data-category="curso">
+              <div class="certificado-header">
+                <div class="certificado-icon">
+                  <i class="fas fa-brain"></i>
+                </div>
+                <div class="certificado-badge">IA</div>
+              </div>
+              <div class="certificado-info">
+                <h3 class="certificado-titulo">
+                  Inteligência Artificial e Machine Learning
+                </h3>
+                <p class="certificado-instituicao">
+                  <i class="fas fa-school"></i>
+                  Plataforma de Ensino
+                </p>
+                <p class="certificado-data">
+                  <i class="fas fa-calendar-alt"></i>
+                  2024
+                </p>
+                <div class="certificado-skills">
+                  <span class="skill-tag">Machine Learning</span>
+                  <span class="skill-tag">Deep Learning</span>
+                  <span class="skill-tag">AI</span>
+                </div>
+              </div>
+              <div class="certificado-actions">
+                <button
+                  onclick="
+                    openPdfModal(
+                      'assets/documents/certificates/certificado_ia_ml.pdf',
+                      'Inteligência Artificial e Machine Learning',
+                    )
+                  "
+                  class="certificado-btn"
+                >
+                  <i class="fas fa-file-pdf"></i>
+                  Ver Certificado
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos Header -->
+
+    <section id="projetos-header" class="projetos-header-section">
+      <div class="container">
         <div class="projetos-title-container">
-            <h1 class="projetos-title">Projetos</h1>
-            <div class="title-decoration">
-                <span class="line"></span>
-                <span class="dot"></span>
-                <span class="line"></span>
-            </div>
+          <h1 class="projetos-title">Projetos</h1>
+          <div class="title-decoration">
+            <span class="line"></span>
+            <span class="dot"></span>
+            <span class="line"></span>
+          </div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<!-- Projetos Python -->
+    <!-- Projetos Python -->
 
-<section id="projetos-python" class="projetos-section">
-    <div class="container">
+    <section id="projetos-python" class="projetos-section">
+      <div class="container">
         <div class="section-header">
-            <h2>Projetos Python</h2>
-            <p class="section-subtitle">Uma seleção dos meus trabalhos em ciência de dados e desenvolvimento</p>
-            <div class="header-line"></div>
+          <h2>Projetos Python</h2>
+          <p class="section-subtitle">
+            Uma seleção dos meus trabalhos em análise de dados e engenharia de
+            dados
+          </p>
+          <div class="header-line"></div>
         </div>
-
-        <!-- <div class="filter-tabs">
-            <button class="filter-btn active" data-filter="todos">Todos</button>
-            <button class="filter-btn" data-filter="analise-dados">Análise de Dados</button>
-            <button class="filter-btn" data-filter="visualizacao">Visualização</button> -->
-            <!-- <button class="filter-btn" data-filter="automacao">Automação</button> -->
-        <!-- </div> -->
 
         <div class="projetos-grid">
-            <!-- Projeto 1 -->
-            <div class="projeto-card" data-category="analise-dados machine-learning">
-                <div class="projeto-img">
-                    <img src="projeto1.jpg" alt="Análise de Dados de Vendas">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="https://github.com/seu-usuario/projeto1" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://demo-projeto1.com" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
+          <div class="projeto-card" data-category="visualizacao analise-dados">
+            <div class="projeto-img">
+              <img
+                src="assets/images/projects/dashboards/img_dashboard_covid.png"
+                alt="Dashboard COVID-19"
+              />
+              <div class="projeto-overlay">
+                <div class="projeto-links">
+                  <a
+                    href="https://github.com/Lucasfonseca2002/Dashboard-COVID-19"
+                    class="projeto-link github"
+                    target="_blank"
+                  >
+                    <i class="fab fa-github"></i>
+                  </a>
+                  <a
+                    href="https://dash-covid-19.streamlit.app/ "
+                    class="projeto-link demo"
+                    target="_blank"
+                  >
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
                 </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Análise de Dados de Vendas</h3>
-                    <p class="projeto-descricao">Análise exploratória e previsão de vendas utilizando séries temporais com Prophet e Pandas.</p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Pandas</span>
-                        <span class="tech-tag">Prophet</span>
-                        <span class="tech-tag">Matplotlib</span>
-                    </div>
-                </div>
+              </div>
             </div>
-
-            <!-- Projeto 2 -->
-            <!-- <div class="projeto-card" data-category="machine-learning">
-                <div class="projeto-img">
-                    <img src="projeto2.jpg" alt="Classificação de Imagens">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="https://github.com/seu-usuario/projeto2" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://demo-projeto2.com" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Classificação de Imagens</h3>
-                    <p class="projeto-descricao">Modelo de deep learning para classificação de imagens utilizando TensorFlow e Keras.</p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">TensorFlow</span>
-                        <span class="tech-tag">Keras</span>
-                        <span class="tech-tag">CNN</span>
-                    </div>
-                </div>
-            </div> -->
-
-            <!-- Projeto 3 -->
-            <div class="projeto-card" data-category="visualizacao analise-dados">
-                <div class="projeto-img">
-                    <img src="projeto3.jpg" alt="Dashboard COVID-19">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="https://github.com/seu-usuario/projeto3" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://demo-projeto3.com" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Dashboard COVID-19</h3>
-                    <p class="projeto-descricao">Dashboard interativo para visualização de dados da COVID-19 usando Plotly e Dash.</p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Plotly</span>
-                        <span class="tech-tag">Dash</span>
-                        <span class="tech-tag">Pandas</span>
-                    </div>
-                </div>
+            <div class="projeto-info">
+              <h3 class="projeto-titulo">Dashboard COVID-19</h3>
+              <p class="projeto-descricao">
+                Dashboard interativo para visualização de dados da COVID-19
+                usando Plotly e Dash.
+              </p>
+              <div class="projeto-tech">
+                <span class="tech-tag">Plotly</span>
+                <span class="tech-tag">Streamlit</span>
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">APIs</span>
+              </div>
             </div>
+          </div>
 
-            <!-- Projeto 4 -->
-            <div class="projeto-card" data-category="automacao">
-                <div class="projeto-img">
-                    <img src="projeto4.jpg" alt="Web Scraping Automatizado">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="https://github.com/seu-usuario/projeto4" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://demo-projeto4.com" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
+          <div class="projeto-card" data-category="automacao analise-dados">
+            <div class="projeto-img">
+              <img
+                src="assets/images/projects/cards/img_em_desenvolvimento.png"
+                alt="ETL Automatizado"
+              />
+              <div class="projeto-overlay">
+                <div class="projeto-links">
+                  <a
+                    href="https://github.com/seu-usuario/projeto6"
+                    class="projeto-link github"
+                    target="_blank"
+                  >
+                    <i class="fab fa-github"></i>
+                  </a>
+                  <a
+                    href="https://demo-projeto6.com"
+                    class="projeto-link demo"
+                    target="_blank"
+                  >
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
                 </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Web Scraping Automatizado</h3>
-                    <p class="projeto-descricao">Sistema de coleta automática de dados de e-commerce usando Selenium e BeautifulSoup.</p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Selenium</span>
-                        <span class="tech-tag">BeautifulSoup</span>
-                        <span class="tech-tag">Pandas</span>
-                    </div>
-                </div>
+              </div>
             </div>
-
-            <!-- Projeto 5 -->
-            <div class="projeto-card" data-category="machine-learning visualizacao">
-                <div class="projeto-img">
-                    <img src="projeto5.jpg" alt="Análise de Sentimentos">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="https://github.com/seu-usuario/projeto5" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://demo-projeto5.com" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Análise de Sentimentos</h3>
-                    <p class="projeto-descricao">Modelo de NLP para análise de sentimentos em comentários de redes sociais usando NLTK e Scikit-learn.</p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">NLTK</span>
-                        <span class="tech-tag">Scikit-learn</span>
-                        <span class="tech-tag">NLP</span>
-                    </div>
-                </div>
+            <div class="projeto-info">
+              <h3 class="projeto-titulo">ETL Automatizado</h3>
+              <p class="projeto-descricao">
+                Pipeline de ETL para processamento de dados de múltiplas fontes
+                usando Pandas e SQL e Python para automação.
+              </p>
+              <div class="projeto-tech">
+                <span class="tech-tag">Pandas</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">ETL</span>
+                <span class="tech-tag">Databricks</span>
+              </div>
             </div>
-
-            <!-- Projeto 6 -->
-            <div class="projeto-card" data-category="automacao analise-dados">
-                <div class="projeto-img">
-                    <img src="projeto6.jpg" alt="ETL Automatizado">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="https://github.com/seu-usuario/projeto6" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="https://demo-projeto6.com" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">ETL Automatizado</h3>
-                    <p class="projeto-descricao">Pipeline de ETL para processamento de dados de múltiplas fontes usando Pandas e SQLAlchemy.</p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Pandas</span>
-                        <span class="tech-tag">SQLAlchemy</span>
-                        <span class="tech-tag">ETL</span>
-                    </div>
-                </div>
-            </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <div class="ver-mais-container">
-            <a href="https://github.com/seu-usuario" class="ver-mais-btn" target="_blank">
-                Ver mais projetos no GitHub
-                <i class="fas fa-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</section>
+    <!-- Projetos Power BI -->
 
-<!-- Projetos Power BI -->
-
-<section id="powerbi-projects" class="projetos-section">
-    <div class="container">
+    <section id="powerbi-projects" class="projetos-section">
+      <div class="container">
         <div class="section-header">
-            <h2>Projetos de Power BI</h2>
-            <p class="section-subtitle">Dashboards e análises de dados desenvolvidos com Microsoft Power BI</p>
-            <div class="header-line"></div>
+          <h2>Projetos de Power BI</h2>
+          <p class="section-subtitle">
+            Dashboards e análises de dados desenvolvidos com Microsoft Power BI
+          </p>
+          <div class="header-line"></div>
         </div>
-        
-        <!-- Filtros de projetos (opcional) -->
-        <!-- <div class="filter-tabs">
-            <button class="filter-btn active">Todos</button>
-            <button class="filter-btn">Financeiro</button>
-            <button class="filter-btn">Vendas</button>
-            <button class="filter-btn">RH</button>
-            <button class="filter-btn">Marketing</button>
-        </div> -->
-        
+
         <div class="projetos-grid">
-            <!-- Projeto 1 -->
-            <div class="projeto-card" data-aos="fade-up">
-                <div class="projeto-img">
-                    <img src="img/projects/powerbi-dashboard-vendas.jpg" alt="Dashboard de Vendas">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="#" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                            <!-- <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a> -->
-                        </div>
-                    </div>
+          <!-- Projeto 1 -->
+          <div class="projeto-card" data-aos="fade-up">
+            <div class="projeto-img">
+              <img
+                src="assets/images/projects/cards/img_em_desenvolvimento.png"
+                alt="Dashboard de Vendas"
+              />
+              <div class="projeto-overlay">
+                <div class="projeto-links">
+                  <a href="#" class="projeto-link demo" target="_blank">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
                 </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Dashboard de Análise de Vendas</h3>
-                    <p class="projeto-descricao">
-                        Dashboard interativo para análise de vendas com KPIs, tendências temporais e segmentação por região e categoria de produtos.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Power BI</span>
-                        <span class="tech-tag">DAX</span>
-                        <span class="tech-tag">Vendas</span>
-                    </div>
-                </div>
+              </div>
             </div>
+            <div class="projeto-info">
+              <h3 class="projeto-titulo">Dashboard de Análise de Vendas</h3>
+              <p class="projeto-descricao">
+                Dashboard interativo para análise de vendas com KPIs, tendências
+                temporais e segmentação por região e categoria de produtos.
+              </p>
+              <div class="projeto-tech">
+                <span class="tech-tag">Power BI</span>
+                <span class="tech-tag">DAX</span>
+                <span class="tech-tag">Vendas</span>
+              </div>
+            </div>
+          </div>
 
-            <!-- Projeto 2 -->
-            <div class="projeto-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="projeto-img">
-                    <img src="img/projects/powerbi-financeiro.jpg" alt="Dashboard Financeiro">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="#" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                            <!-- <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i> -->
-                            </a>
-                        </div>
-                    </div>
+          <div class="projeto-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="projeto-img">
+              <img
+                src="assets/images/projects/dashboards/img_dashboard_rh_analytics.png"
+                alt="Dashboard RH"
+              />
+              <div class="projeto-overlay">
+                <div class="projeto-links">
+                  <a
+                    href="assets/documents/powerbi/dashboard_analise_dados_RH.pbix"
+                    class="projeto-link demo"
+                    target="_blank"
+                    download
+                  >
+                    <i class="fas fa-download"></i>
+                  </a>
+                  <a href="#" class="projeto-link github" target="_blank">
+                    <i class="fab fa-github"></i>
+                  </a>
                 </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Painel Financeiro Corporativo</h3>
-                    <p class="projeto-descricao">
-                        Dashboard financeiro com análise de receitas, despesas, margem de lucro e projeções financeiras para tomada de decisão executiva.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Power BI</span>
-                        <span class="tech-tag">Finanças</span>
-                        <span class="tech-tag">Forecast</span>
-                    </div>
-                </div>
+              </div>
             </div>
+            <div class="projeto-info">
+              <h3 class="projeto-titulo">Analytics de Recursos Humanos</h3>
+              <p class="projeto-descricao">
+                Análise de indicadores de RH como turnover, absenteísmo,
+                desempenho e satisfação dos colaboradores com insights para
+                gestão de pessoas.
+              </p>
+              <div class="projeto-tech">
+                <span class="tech-tag">Power BI</span>
+                <span class="tech-tag">RH</span>
+                <span class="tech-tag">People Analytics</span>
+              </div>
+            </div>
+          </div>
 
-            <!-- Projeto 3 -->
-            <div class="projeto-card" data-aos="fade-up" data-aos-delay="200">
-                <div class="projeto-img">
-                    <img src="/Power BI/Dash - RH/dashboard.png" alt="Dashboard RH">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="/Power BI/Dash RH/dashboard_analise_dados_RH.pbix" class="projeto-link demo" target="_blank" download>
-                                <i class="fas fa-download"></i>
-                            </a>
-                            <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
+          <!-- Projeto 4 -->
+          <div class="projeto-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="projeto-img">
+              <img
+                src="assets/images/projects/dashboards/img_dashboard_powerbi_mkt.png"
+                alt="Dashboard Marketing"
+              />
+              <div class="projeto-overlay">
+                <div class="projeto-links">
+                  <a
+                    href="assets/documents/powerbi/dashboard_analise_campanhas_marketing.pbix"
+                    class="projeto-link demo"
+                    target="_blank"
+                    download
+                  >
+                    <i class="fas fa-download"></i>
+                  </a>
+                  <a href="#" class="projeto-link github" target="_blank">
+                    <i class="fab fa-github"></i>
+                  </a>
                 </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Analytics de Recursos Humanos</h3>
-                    <p class="projeto-descricao">
-                        Análise de indicadores de RH como turnover, absenteísmo, desempenho e satisfação dos colaboradores com insights para gestão de pessoas.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Power BI</span>
-                        <span class="tech-tag">RH</span>
-                        <span class="tech-tag">People Analytics</span>
-                    </div>
-                </div>
+              </div>
             </div>
-
-            <!-- Projeto 4 -->
-            <div class="projeto-card" data-aos="fade-up" data-aos-delay="300">
-                <div class="projeto-img">
-                    <img src="/Power BI/Dash - Campanhas de MKT/dashboard.png" alt="Dashboard Marketing">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="/Power BI/Dash - Campanhas de MKT/dashboard_analise_campanhas_marketing.pbix" class="projeto-link demo" target="_blank" download>
-                                <i class="fas fa-download"></i>
-                            </a>
-                            <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Marketing Analytics</h3>
-                    <p class="projeto-descricao">
-                        Dashboard para análise de campanhas de marketing, incluindo ROI, conversão, engajamento e segmentação de público por canais digitais.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Power BI</span>
-                        <span class="tech-tag">Marketing</span>
-                    </div>
-                </div>
+            <div class="projeto-info">
+              <h3 class="projeto-titulo">Marketing Analytics</h3>
+              <p class="projeto-descricao">
+                Dashboard para análise de campanhas de marketing, incluindo ROI,
+                conversão, engajamento e segmentação de público por canais
+                digitais.
+              </p>
+              <div class="projeto-tech">
+                <span class="tech-tag">Power BI</span>
+                <span class="tech-tag">Marketing</span>
+              </div>
             </div>
+          </div>
         </div>
+      </div>
+    </section>
 
-        <!-- <div class="ver-mais-container">
-            <a href="#" class="ver-mais-btn">
-                Ver mais projetos de Power BI
-                <i class="fas fa-arrow-right"></i>
-            </a>
-        </div> -->
-    </div>
-</section>
+    <!-- Projetos de SQL -->
 
-<!-- Projetos de SQL -->
-
-<section id="sql-projects" class="projetos-section">
-    <div class="container">
+    <section id="sql-projects" class="projetos-section">
+      <div class="container">
         <div class="section-header">
-            <h2>Projetos de SQL</h2>
-            <p class="section-subtitle">Consultas, análises e soluções de banco de dados desenvolvidas com SQL</p>
-            <div class="header-line"></div>
+          <h2>Projetos de SQL e NoSQL</h2>
+          <p class="section-subtitle">
+            Análises, modelagens e criação de projetos de engenharia de dados
+            tanto para bancos relacionais como para bancos não relacionais
+          </p>
+          <div class="header-line"></div>
         </div>
-        
-        <!-- Filtros de projetos -->
-        <!-- <div class="filter-tabs">
-            <button class="filter-btn active">Todos</button>
-            <button class="filter-btn">Análise de Dados</button>
-            <button class="filter-btn">Modelagem</button>
-            <button class="filter-btn">ETL</button>
-            <button class="filter-btn">Otimização</button>
-        </div> -->
-        
+
         <div class="projetos-grid">
-            <!-- Projeto 1 -->
-            <div class="projeto-card" data-aos="fade-up">
-                <div class="projeto-img">
-                    <img src="img/projects/sql-data-analysis.jpg" alt="Análise de Dados SQL">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="#" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                            <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
+          <!-- Projeto 1 -->
+          <div class="projeto-card" data-aos="fade-up">
+            <div class="projeto-img">
+              <img
+                src="https://t2.tudocdn.net/756512?w=1920&h=1080"
+                alt="Análise de Dados SQL"
+              />
+              <div class="projeto-overlay">
+                <div class="projeto-links">
+                  <a
+                    href="https://lucasfonseca2002.github.io/spotify-trends-analysis/presentation/"
+                    class="projeto-link demo"
+                    target="_blank"
+                  >
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a
+                    href="https://github.com/Lucasfonseca2002/spotify-trends-analysis"
+                    class="projeto-link github"
+                    target="_blank"
+                  >
+                    <i class="fab fa-github"></i>
+                  </a>
                 </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Análise de Vendas com SQL Avançado</h3>
-                    <p class="projeto-descricao">
-                        Projeto de análise de dados de vendas utilizando SQL avançado, incluindo window functions, CTEs e subconsultas para identificar tendências e padrões de compra.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">PostgreSQL</span>
-                        <span class="tech-tag">Análise de Dados</span>
-                        <span class="tech-tag">Window Functions</span>
-                    </div>
-                </div>
+              </div>
             </div>
-
-            <!-- Projeto 2 -->
-            <div class="projeto-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="projeto-img">
-                    <img src="img/projects/sql-database-modeling.jpg" alt="Modelagem de Banco de Dados">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="#" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                            <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Modelagem de Banco de Dados E-commerce</h3>
-                    <p class="projeto-descricao">
-                        Desenvolvimento de um modelo de banco de dados relacional para plataforma de e-commerce, com normalização, índices otimizados e procedures para operações comuns.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">MySQL</span>
-                        <span class="tech-tag">Modelagem</span>
-                        <span class="tech-tag">Stored Procedures</span>
-                    </div>
-                </div>
+            <div class="projeto-info">
+              <h3 class="projeto-titulo">
+                Análise de Tendências Musicais do Spotify
+              </h3>
+              <p class="projeto-descricao">
+                Análise abrangente de 114.000 músicas do Spotify utilizando SQL
+                avançado. Inclui análise exploratória, design de schema
+                normalizado, processo ETL completo e análises complexas sobre
+                padrões de popularidade, características sonoras e
+                comportamentos por gênero musical. Projeto completo com
+                dashboard interativo.
+              </p>
+              <div class="projeto-tech">
+                <span class="tech-tag">PostgreSQL</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">ETL</span>
+                <span class="tech-tag">Dashboard</span>
+                <span class="tech-tag">Análise de Dados</span>
+              </div>
             </div>
+          </div>
 
-            <!-- Projeto 3 -->
-            <div class="projeto-card" data-aos="fade-up" data-aos-delay="200">
+          <!-- Projeto 2 -->
+          <div class="projeto-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="projeto-img">
+              <img
+                src="img/projects/sql-database-modeling.jpg"
+                alt="Modelagem de Banco de Dados"
+              />
+              <div class="projeto-overlay">
+                <div class="projeto-links">
+                  <a href="#" class="projeto-link demo" target="_blank">
+                    <i class="fas fa-external-link-alt"></i>
+                  </a>
+                  <a href="#" class="projeto-link github" target="_blank">
+                    <i class="fab fa-github"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="projeto-info">
+              <h3 class="projeto-titulo">
+                Modelagem de Banco de Dados E-commerce
+              </h3>
+              <p class="projeto-descricao">
+                Desenvolvimento de um modelo de banco de dados relacional para
+                plataforma de e-commerce, com normalização, índices otimizados e
+                procedures para operações comuns.
+              </p>
+              <div class="projeto-tech">
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Modelagem</span>
+                <span class="tech-tag">Stored Procedures</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projeto 3 -->
+          <!-- <div class="projeto-card" data-aos="fade-up" data-aos-delay="200">
                 <div class="projeto-img">
                     <img src="img/projects/sql-etl-pipeline.jpg" alt="Pipeline ETL">
                     <div class="projeto-overlay">
@@ -645,10 +976,10 @@
                         <span class="tech-tag">Data Warehouse</span>
                     </div>
                 </div>
-            </div>
+            </div> -->
 
-            <!-- Projeto 4 -->
-            <div class="projeto-card" data-aos="fade-up" data-aos-delay="300">
+          <!-- Projeto 4 -->
+          <!-- <div class="projeto-card" data-aos="fade-up" data-aos-delay="300">
                 <div class="projeto-img">
                     <img src="img/projects/sql-performance.jpg" alt="Otimização de Performance">
                     <div class="projeto-overlay">
@@ -673,192 +1004,82 @@
                         <span class="tech-tag">Índices</span>
                     </div>
                 </div>
-            </div>
-        </div>
-
-        <!-- <div class="ver-mais-container">
-            <a href="#" class="ver-mais-btn">
-                Ver mais projetos de SQL
-                <i class="fas fa-arrow-right"></i>
-            </a>
-        </div> -->
-    </div>
-</section>
-
-<!-- Projetos de Machine Learning --> 
-
-<!-- <section id="ml-projects" class="projetos-section">
-    <div class="container">
-        <div class="section-header">
-            <h2>Projetos de Machine Learning</h2>
-            <p class="section-subtitle">Modelos preditivos e soluções de inteligência artificial desenvolvidos com técnicas avançadas</p>
-            <div class="header-line"></div>
-        </div> -->
-        
-        <!-- Filtros de projetos
-        <div class="filter-tabs">
-            <button class="filter-btn active">Todos</button>
-            <button class="filter-btn">Classificação</button>
-            <button class="filter-btn">Regressão</button>
-            <button class="filter-btn">NLP</button>
-            <button class="filter-btn">Clustering</button>
-        </div> -->
-        
-        <!-- <div class="projetos-grid"> -->
-            <!-- Projeto 1 -->
-            <!-- <div class="projeto-card" data-aos="fade-up">
-                <div class="projeto-img">
-                    <img src="img/projects/ml-credit-scoring.jpg" alt="Credit Scoring Model">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="#" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                            <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Modelo de Credit Scoring</h3>
-                    <p class="projeto-descricao">
-                        Desenvolvimento de um modelo de machine learning para avaliação de risco de crédito, utilizando algoritmos de classificação e técnicas de feature engineering para prever a probabilidade de inadimplência.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Scikit-learn</span>
-                        <span class="tech-tag">XGBoost</span>
-                        <span class="tech-tag">Classificação</span>
-                    </div>
-                </div>
             </div> -->
-
-            <!-- Projeto 2 -->
-            <!-- <div class="projeto-card" data-aos="fade-up" data-aos-delay="100">
-                <div class="projeto-img">
-                    <img src="img/projects/ml-sentiment-analysis.jpg" alt="Análise de Sentimentos">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="#" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                            <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Análise de Sentimentos em Redes Sociais</h3>
-                    <p class="projeto-descricao">
-                        Sistema de análise de sentimentos para monitorar menções de marca em redes sociais, utilizando técnicas de NLP e deep learning para classificar comentários como positivos, negativos ou neutros.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">BERT</span>
-                        <span class="tech-tag">PyTorch</span>
-                        <span class="tech-tag">NLP</span>
-                    </div>
-                </div>
-            </div> -->
-
-            <!-- Projeto 3 -->
-            <!-- <div class="projeto-card" data-aos="fade-up" data-aos-delay="200">
-                <div class="projeto-img">
-                    <img src="img/projects/ml-price-prediction.jpg" alt="Previsão de Preços">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="#" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                            <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Previsão de Preços Imobiliários</h3>
-                    <p class="projeto-descricao">
-                        Modelo de regressão para prever preços de imóveis com base em características como localização, tamanho e amenidades, utilizando técnicas de regularização para evitar overfitting.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Random Forest</span>
-                        <span class="tech-tag">Regressão</span>
-                        <span class="tech-tag">Feature Selection</span>
-                    </div>
-                </div>
-            </div> -->
-
-            <!-- Projeto 4 -->
-            <!-- <div class="projeto-card" data-aos="fade-up" data-aos-delay="300">
-                <div class="projeto-img">
-                    <img src="img/projects/ml-customer-segmentation.jpg" alt="Segmentação de Clientes">
-                    <div class="projeto-overlay">
-                        <div class="projeto-links">
-                            <a href="#" class="projeto-link demo" target="_blank">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                            <a href="#" class="projeto-link github" target="_blank">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="projeto-info">
-                    <h3 class="projeto-titulo">Segmentação de Clientes com Clustering</h3>
-                    <p class="projeto-descricao">
-                        Análise de segmentação de clientes utilizando algoritmos de clustering para identificar grupos com comportamentos similares, permitindo estratégias de marketing personalizadas.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">K-means</span>
-                        <span class="tech-tag">DBSCAN</span>
-                        <span class="tech-tag">Clustering</span>
-                    </div>
-                </div>
-            </div>
         </div>
+      </div>
+    </section>
 
-        <div class="ver-mais-container">
-            <a href="#" class="ver-mais-btn">
-                Ver mais projetos de Machine Learning
-                <i class="fas fa-arrow-right"></i>
-            </a>
-        </div>
-    </div>
-</section> -->
+    <!-- Rodapé -->
 
-<!-- Rodapé -->
-
-<footer class="footer">
-    <div class="container">
+    <footer class="footer">
+      <div class="container">
         <div class="footer-content">
-            <div class="footer-logo">
-                <h3>Lucas Fonseca</h3>
-                <p>Analista de Dados</p>
-            </div>
-            
-            <div class="footer-social">
-                <a href="https://github.com/Lucasfonseca2002" target="_blank" class="social-icon">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/lucas-fonseca-21080a203/" target="_blank" class="social-icon">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-                <a href="mailto: lucasfonsecabf@gmail.com" class="social-icon">
-                    <i class="fas fa-envelope"></i>
-                </a>
-                <!-- <a href="https://medium.com/@seu-usuario" target="_blank" class="social-icon">
-                    <i class="fab fa-medium-m"></i>
-                </a> -->
-            </div>
-        </div>
-        
-        <div class="footer-bottom">
-            <p class="copyright">© 2025 Todos os direitos reservados</p>
-        </div>
-    </div>
-</footer>
+          <div class="footer-logo">
+            <h3>Lucas Fonseca</h3>
+            <p>Engenheiro de Dados Jr</p>
+          </div>
 
-    <script src="script.js"></script>
-</body>
+          <div class="footer-social">
+            <a
+              href="https://github.com/Lucasfonseca2002"
+              target="_blank"
+              class="social-icon"
+            >
+              <i class="fab fa-github"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/lucas-fonseca-21080a203/"
+              target="_blank"
+              class="social-icon"
+            >
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto: lucasfonsecabf@gmail.com" class="social-icon">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">© 2025 Todos os direitos reservados</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal de Visualização de PDF -->
+    <div id="pdfModal" class="pdf-modal">
+      <div class="pdf-modal-content">
+        <div class="pdf-modal-header">
+          <h3 id="pdfModalTitle">Certificado</h3>
+          <div class="pdf-modal-actions">
+            <a
+              id="pdfDownloadBtn"
+              href="#"
+              download
+              class="pdf-action-btn"
+              title="Baixar PDF"
+            >
+              <i class="fas fa-download"></i>
+            </a>
+            <button
+              id="pdfFullscreenBtn"
+              class="pdf-action-btn"
+              title="Tela cheia"
+            >
+              <i class="fas fa-expand"></i>
+            </button>
+            <button class="pdf-close-btn" onclick="closePdfModal()">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+        </div>
+        <div class="pdf-modal-body">
+          <iframe id="pdfViewer" src="" frameborder="0"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/mobile-menu.js"></script>
+  </body>
 </html>

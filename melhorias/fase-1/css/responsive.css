@@ -1,0 +1,507 @@
+/* =====================================================
+   LAYOUT RESPONSIVO - MOBILE FIRST
+   Portfólio Lucas Fonseca - Engenheiro de Dados
+   ===================================================== */
+
+/* === BASE MOBILE (320px - 767px) === */
+
+body {
+  font-size: clamp(0.875rem, 1.5vw, 1rem);
+}
+
+.container {
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+section {
+  padding: 2rem 0;
+}
+
+/* === HEADER / NAVEGAÇÃO === */
+
+header {
+  padding: 1rem 5%;
+}
+
+header .logo h1 {
+  font-size: clamp(1.25rem, 4vw, 1.5rem);
+}
+
+header nav {
+  display: none;
+}
+
+/* === HERO SECTION === */
+
+.hero {
+  padding: 3rem 5%;
+}
+
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+}
+
+.profile-image {
+  width: 100%;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.profile-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
+
+.profile-info {
+  width: 100%;
+}
+
+.profile-info h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 0.5rem;
+}
+
+.profile-info .greeting,
+.profile-info .bio {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.social-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cv-button {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.9rem;
+}
+
+/* === SOBRE SECTION === */
+
+.sobre-section {
+  padding: 2rem 0;
+}
+
+.sobre-header h2 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-align: center;
+}
+
+.sobre-header h3 {
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.sobre-text {
+  margin-top: 1.5rem;
+}
+
+/* === HABILIDADES SECTION === */
+
+.habilidades-section .section-header h2 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-align: center;
+}
+
+.skill-category {
+  margin-bottom: 2rem;
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.category-header h3 {
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+  text-align: center;
+}
+
+.skill-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.skill-card {
+  padding: 1.25rem;
+}
+
+/* === CERTIFICADOS SECTION === */
+
+.certificados-section .section-header h2 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-align: center;
+}
+
+.certificados-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.certificado-card {
+  padding: 1.5rem;
+}
+
+.certificado-titulo {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+}
+
+/* === PROJETOS SECTION === */
+
+.projetos-header-section .projetos-title {
+  font-size: clamp(2rem, 6vw, 3rem);
+  text-align: center;
+}
+
+.projetos-section .section-header h2 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-align: center;
+}
+
+.projetos-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.projeto-card {
+  width: 100%;
+}
+
+.projeto-titulo {
+  font-size: clamp(1.125rem, 3vw, 1.5rem);
+}
+
+.projeto-descricao {
+  font-size: clamp(0.875rem, 2vw, 1rem);
+}
+
+.projeto-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tech-tag {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+/* === FOOTER === */
+
+footer {
+  padding: 2rem 5%;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+.footer-logo h3 {
+  font-size: clamp(1.25rem, 3vw, 1.5rem);
+}
+
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* ===================================================== */
+/* === TABLET (768px - 1023px) === */
+/* ===================================================== */
+
+@media (min-width: 768px) {
+  
+  body {
+    font-size: 1rem;
+  }
+  
+  .container {
+    padding-left: 8%;
+    padding-right: 8%;
+  }
+  
+  section {
+    padding: 3rem 0;
+  }
+  
+  /* === HEADER === */
+  
+  header {
+    padding: 1.5rem 8%;
+  }
+  
+  header nav {
+    display: block;
+  }
+  
+  header nav ul {
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  /* === HERO === */
+  
+  .hero {
+    padding: 4rem 8%;
+  }
+  
+  .profile-container {
+    flex-direction: row;
+    text-align: left;
+    gap: 3rem;
+  }
+  
+  .profile-image {
+    max-width: 250px;
+  }
+  
+  .profile-info {
+    flex: 1;
+  }
+  
+  .social-links {
+    justify-content: flex-start;
+  }
+  
+  /* === SKILLS === */
+  
+  .skill-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+  
+  /* === CERTIFICADOS === */
+  
+  .certificados-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  
+  /* === PROJETOS === */
+  
+  .projetos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+  
+  /* === FOOTER === */
+  
+  footer {
+    padding: 3rem 8%;
+  }
+  
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+/* ===================================================== */
+/* === DESKTOP (1024px - 1279px) === */
+/* ===================================================== */
+
+@media (min-width: 1024px) {
+  
+  .container {
+    padding-left: 10%;
+    padding-right: 10%;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  
+  section {
+    padding: 4rem 0;
+  }
+  
+  /* === HEADER === */
+  
+  header {
+    padding: 2rem 10%;
+  }
+  
+  header nav ul {
+    gap: 2rem;
+  }
+  
+  /* === HERO === */
+  
+  .hero {
+    padding: 5rem 10%;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+  }
+  
+  .profile-container {
+    gap: 4rem;
+  }
+  
+  .profile-image {
+    max-width: 300px;
+  }
+  
+  /* === SKILLS === */
+  
+  .skill-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  
+  /* === CERTIFICADOS === */
+  
+  .certificados-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+  
+  /* === PROJETOS === */
+  
+  .projetos-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+  }
+  
+  /* === FOOTER === */
+  
+  footer {
+    padding: 4rem 10%;
+  }
+}
+
+/* ===================================================== */
+/* === DESKTOP LARGE (1280px+) === */
+/* ===================================================== */
+
+@media (min-width: 1280px) {
+  
+  .container {
+    max-width: 1400px;
+  }
+  
+  section {
+    padding: 5rem 0;
+  }
+  
+  /* === HERO === */
+  
+  .hero {
+    padding: 6rem 10%;
+  }
+  
+  .profile-image {
+    max-width: 350px;
+  }
+  
+  .profile-info h2 {
+    font-size: 3rem;
+  }
+  
+  /* === GRIDS === */
+  
+  .skill-cards {
+    gap: 2rem;
+  }
+  
+  .certificados-grid {
+    gap: 3rem;
+  }
+  
+  .projetos-grid {
+    gap: 3.5rem;
+  }
+}
+
+/* ===================================================== */
+/* === LANDSCAPE ORIENTATION === */
+/* ===================================================== */
+
+@media (max-height: 600px) and (orientation: landscape) {
+  
+  .hero {
+    min-height: auto;
+    padding: 3rem 5%;
+  }
+  
+  .profile-container {
+    gap: 2rem;
+  }
+  
+  .profile-image {
+    max-width: 150px;
+  }
+  
+  section {
+    padding: 2rem 0;
+  }
+}
+
+/* ===================================================== */
+/* === PRINT STYLES === */
+/* ===================================================== */
+
+@media print {
+  
+  header,
+  footer,
+  .social-links,
+  .mobile-menu-toggle,
+  .mobile-menu,
+  .mobile-menu-overlay {
+    display: none !important;
+  }
+  
+  body {
+    background: white;
+    color: black;
+  }
+  
+  section {
+    page-break-inside: avoid;
+  }
+}
+
+/* ===================================================== */
+/* === ACESSIBILIDADE - REDUCED MOTION === */
+/* ===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
